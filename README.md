@@ -2,7 +2,7 @@
 ## Overview
 An interactive sales dashboard built in Microsoft Excel to analyze e-commerce performance across regions, categories, and products.
 
-                <img width="1456" height="928" alt="image" src="https://github.com/user-attachments/assets/0f34462c-5bfa-48aa-a366-ac8eba3d8dff" />
+<img width="1456" height="928" alt="image" src="https://github.com/user-attachments/assets/0f34462c-5bfa-48aa-a366-ac8eba3d8dff" />
 
 ## Dataset
 
