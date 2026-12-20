@@ -21,6 +21,9 @@ An interactive sales dashboard built in Microsoft Excel to analyze e-commerce pe
 - Top Category: Electronics
 - Top Product: Camera
 
+<img width="1456" height="928" alt="image" src="https://github.com/user-attachments/assets/6ed9a1d2-590f-4a2a-9161-46dba83be078" />
+
+
 ## Skills Demonstrated
 
 - Data cleaning and analysis
